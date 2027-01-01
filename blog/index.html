@@ -160,6 +160,15 @@ tr:last-child td{border-bottom:none}
 .rodape-cols{display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between}
 .rodape nav{display:flex;flex-direction:column;gap:2px}
 .rodape nav strong{color:#fff;font-family:"Lora",serif;margin-bottom:8px}
+/* Chamada para a loja */
+.cta-loja{background:linear-gradient(150deg,#123129 0%,#0c201b 80%);border:1px solid #2e5046;border-radius:24px;box-shadow:var(--sombra);padding:44px 40px;text-align:center}
+.cta-loja .cta-selo{display:inline-block;background:rgba(242,101,34,.16);border:1px solid rgba(255,154,92,.45);color:#ffb38a;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.cta-loja h2{font-size:clamp(1.6rem,3.6vw,2.2rem);margin:0 0 12px;color:#fff}
+.cta-loja p{color:#cfe6e0;font-size:1.08rem;max-width:560px;margin:0 auto 26px}
+.cta-loja .btn{font-size:1.08rem;padding:16px 38px;min-height:56px}
+.cta-guia{margin:34px 0 10px;padding:38px 30px}
+@media(max-width:760px){.cta-loja{padding:34px 22px}.cta-loja .btn{width:100%}}
+
 @media(max-width:900px){.cats{grid-template-columns:repeat(2,1fr)}.nav{overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}}
 @media(max-width:760px){.grade-guias{grid-template-columns:1fr}.outros-grid{grid-template-columns:1fr}.cats{grid-template-columns:1fr 1fr}}
 </style>
@@ -267,6 +276,16 @@ tr:last-child td{border-bottom:none}
         </article>
       </div>
       <p class="sem-resultado" id="sem-resultado" hidden>Nenhum guia encontrado para essa busca. Tente “cozinha”, “casa”, “tecnologia”, “beleza” ou “pet”.</p>
+    </div>
+  </section>
+  <section class="secao" style="padding-top:0">
+    <div class="wrap">
+      <aside class="cta-loja" aria-label="Conheça nossa loja">
+          <span class="cta-selo">vitrine-top</span>
+          <h2>Quer conhecer nossa loja?</h2>
+          <p>Se você quiser conhecer nossa loja, é só clicar aqui: são 1.000 produtos de cozinha, casa, tecnologia, beleza, pet e muito mais, tudo num lugar só.</p>
+          <a class="btn" href="https://vitrine-top.github.io/" target="_blank" rel="noopener">Conhecer a loja →</a>
+      </aside>
     </div>
   </section>
   <section class="secao" style="padding-top:0">
@@ -573,6 +592,13 @@ tr:last-child td{border-bottom:none}
         <a class="outro-card" href="#pet" data-nav="pet"><span class="tag">Pet</span><strong>Pet: 9 itens para cachorro, gato e casa com bicho</strong><span>Ler o guia →</span></a>
       </div>
     </section>
+
+    <aside class="cta-loja cta-guia" aria-label="Conheça nossa loja">
+          <span class="cta-selo">vitrine-top</span>
+          <h2>Quer conhecer nossa loja?</h2>
+          <p>Se você quiser conhecer nossa loja, é só clicar aqui: são 1.000 produtos de cozinha, casa, tecnologia, beleza, pet e muito mais, tudo num lugar só.</p>
+          <a class="btn" href="https://vitrine-top.github.io/" target="_blank" rel="noopener">Conhecer a loja →</a>
+    </aside>
   </div>
 </main>
 
@@ -844,6 +870,13 @@ tr:last-child td{border-bottom:none}
       <h2>Continue lendo</h2>
       <div class="outros-grid"><a class="outro-card" href="#cozinha" data-nav="cozinha"><span class="tag">Cozinha</span><strong>10 itens de cozinha prática para o verão: cozinhar sem esquentar a casa</strong><span>Ler o guia →</span></a><a class="outro-card" href="#tecnologia" data-nav="tecnologia"><span class="tag">Tecnologia</span><strong>Tecnologia para o dia a dia: 10 itens úteis para celular, trabalho e vídeo</strong><span>Ler o guia →</span></a><a class="outro-card" href="#beleza" data-nav="beleza"><span class="tag">Beleza</span><strong>Beleza e cuidados: 10 itens de cabelo, pele e bem-estar</strong><span>Ler o guia →</span></a><a class="outro-card" href="#pet" data-nav="pet"><span class="tag">Pet</span><strong>Pet: 9 itens para cachorro, gato e casa com bicho</strong><span>Ler o guia →</span></a></div>
     </section>
+
+    <aside class="cta-loja cta-guia" aria-label="Conheça nossa loja">
+          <span class="cta-selo">vitrine-top</span>
+          <h2>Quer conhecer nossa loja?</h2>
+          <p>Se você quiser conhecer nossa loja, é só clicar aqui: são 1.000 produtos de cozinha, casa, tecnologia, beleza, pet e muito mais, tudo num lugar só.</p>
+          <a class="btn" href="https://vitrine-top.github.io/" target="_blank" rel="noopener">Conhecer a loja →</a>
+    </aside>
   </div>
 </main>
 
@@ -1115,6 +1148,13 @@ tr:last-child td{border-bottom:none}
       <h2>Continue lendo</h2>
       <div class="outros-grid"><a class="outro-card" href="#cozinha" data-nav="cozinha"><span class="tag">Cozinha</span><strong>10 itens de cozinha prática para o verão: cozinhar sem esquentar a casa</strong><span>Ler o guia →</span></a><a class="outro-card" href="#casa" data-nav="casa"><span class="tag">Casa</span><strong>Casa prática: 10 itens que facilitam a limpeza e o conforto</strong><span>Ler o guia →</span></a><a class="outro-card" href="#beleza" data-nav="beleza"><span class="tag">Beleza</span><strong>Beleza e cuidados: 10 itens de cabelo, pele e bem-estar</strong><span>Ler o guia →</span></a><a class="outro-card" href="#pet" data-nav="pet"><span class="tag">Pet</span><strong>Pet: 9 itens para cachorro, gato e casa com bicho</strong><span>Ler o guia →</span></a></div>
     </section>
+
+    <aside class="cta-loja cta-guia" aria-label="Conheça nossa loja">
+          <span class="cta-selo">vitrine-top</span>
+          <h2>Quer conhecer nossa loja?</h2>
+          <p>Se você quiser conhecer nossa loja, é só clicar aqui: são 1.000 produtos de cozinha, casa, tecnologia, beleza, pet e muito mais, tudo num lugar só.</p>
+          <a class="btn" href="https://vitrine-top.github.io/" target="_blank" rel="noopener">Conhecer a loja →</a>
+    </aside>
   </div>
 </main>
 
@@ -1386,6 +1426,13 @@ tr:last-child td{border-bottom:none}
       <h2>Continue lendo</h2>
       <div class="outros-grid"><a class="outro-card" href="#cozinha" data-nav="cozinha"><span class="tag">Cozinha</span><strong>10 itens de cozinha prática para o verão: cozinhar sem esquentar a casa</strong><span>Ler o guia →</span></a><a class="outro-card" href="#casa" data-nav="casa"><span class="tag">Casa</span><strong>Casa prática: 10 itens que facilitam a limpeza e o conforto</strong><span>Ler o guia →</span></a><a class="outro-card" href="#tecnologia" data-nav="tecnologia"><span class="tag">Tecnologia</span><strong>Tecnologia para o dia a dia: 10 itens úteis para celular, trabalho e vídeo</strong><span>Ler o guia →</span></a><a class="outro-card" href="#pet" data-nav="pet"><span class="tag">Pet</span><strong>Pet: 9 itens para cachorro, gato e casa com bicho</strong><span>Ler o guia →</span></a></div>
     </section>
+
+    <aside class="cta-loja cta-guia" aria-label="Conheça nossa loja">
+          <span class="cta-selo">vitrine-top</span>
+          <h2>Quer conhecer nossa loja?</h2>
+          <p>Se você quiser conhecer nossa loja, é só clicar aqui: são 1.000 produtos de cozinha, casa, tecnologia, beleza, pet e muito mais, tudo num lugar só.</p>
+          <a class="btn" href="https://vitrine-top.github.io/" target="_blank" rel="noopener">Conhecer a loja →</a>
+    </aside>
   </div>
 </main>
 
@@ -1638,6 +1685,13 @@ tr:last-child td{border-bottom:none}
       <h2>Continue lendo</h2>
       <div class="outros-grid"><a class="outro-card" href="#cozinha" data-nav="cozinha"><span class="tag">Cozinha</span><strong>10 itens de cozinha prática para o verão: cozinhar sem esquentar a casa</strong><span>Ler o guia →</span></a><a class="outro-card" href="#casa" data-nav="casa"><span class="tag">Casa</span><strong>Casa prática: 10 itens que facilitam a limpeza e o conforto</strong><span>Ler o guia →</span></a><a class="outro-card" href="#tecnologia" data-nav="tecnologia"><span class="tag">Tecnologia</span><strong>Tecnologia para o dia a dia: 10 itens úteis para celular, trabalho e vídeo</strong><span>Ler o guia →</span></a><a class="outro-card" href="#beleza" data-nav="beleza"><span class="tag">Beleza</span><strong>Beleza e cuidados: 10 itens de cabelo, pele e bem-estar</strong><span>Ler o guia →</span></a></div>
     </section>
+
+    <aside class="cta-loja cta-guia" aria-label="Conheça nossa loja">
+          <span class="cta-selo">vitrine-top</span>
+          <h2>Quer conhecer nossa loja?</h2>
+          <p>Se você quiser conhecer nossa loja, é só clicar aqui: são 1.000 produtos de cozinha, casa, tecnologia, beleza, pet e muito mais, tudo num lugar só.</p>
+          <a class="btn" href="https://vitrine-top.github.io/" target="_blank" rel="noopener">Conhecer a loja →</a>
+    </aside>
   </div>
 </main>
 
