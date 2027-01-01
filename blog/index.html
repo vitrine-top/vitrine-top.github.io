@@ -170,7 +170,7 @@ tr:last-child td{border-bottom:none}
 @media(max-width:760px){.cta-loja{padding:34px 22px}.cta-loja .btn{width:100%}}
 /* Faixinha pequena da loja no topo da inicial */
 .faixa-loja{background:#0d1f1a;border-bottom:1px solid #2e5046}
-.faixa-loja-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:6px 14px;padding-top:10px;padding-bottom:10px;text-align:left}
+.faixa-loja-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:6px 14px;padding:10px 12px 10px max(12px,env(safe-area-inset-left,0px));text-align:left}
 .faixa-loja p{margin:0;color:#dff0ec;font-size:.95rem;font-weight:600}
 .faixa-loja a{display:inline-flex;align-items:center;justify-content:center;background:var(--laranja);color:#fff;font-weight:800;font-size:.9rem;text-decoration:none;padding:7px 16px;border-radius:999px;min-height:36px;transition:background .15s}
 .faixa-loja a:hover{background:var(--laranja-esc)}
@@ -196,7 +196,7 @@ tr:last-child td{border-bottom:none}
 <!-- PÁGINA INICIAL -->
 <main id="pagina-inicio" data-pagina="inicio">
   <aside class="faixa-loja" aria-label="Conheça nossa loja">
-    <div class="wrap faixa-loja-in">
+    <div class="faixa-loja-in">
       <p>Quer conhecer nossa loja? É só clicar aqui</p>
       <a href="https://vitrine-top.github.io/" target="_blank" rel="noopener">Conhecer a loja →</a>
     </div>
